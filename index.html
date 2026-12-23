@@ -10,7 +10,7 @@
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"></noscript>
 <link rel="preload" as="image" fetchpriority="high" media="(max-width: 640px)" href="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=800&q=60">
 <link rel="preload" as="image" fetchpriority="high" media="(min-width: 641px)" href="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1600&q=75">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v=20261223">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -60,7 +60,7 @@
       </div>
 
       <form class="bk" id="bk" novalidate>
-        <div class="bk-tabs" role="tablist"><button type="button" class="is-on" data-type="airport"><svg class="ic"><use href="#i-plane"/></svg>مطار</button><button type="button" data-type="city"><svg class="ic"><use href="#i-road"/></svg>محافظات</button><button type="button" data-type="hours"><svg class="ic"><use href="#i-clock"/></svg>بالساعة</button></div>
+        <div class="bk-tabs" role="group" aria-label="نوع الرحلة"><button type="button" class="is-on" data-type="airport"><svg class="ic"><use href="#i-plane"/></svg>مطار</button><button type="button" data-type="city"><svg class="ic"><use href="#i-road"/></svg>محافظات</button><button type="button" data-type="hours"><svg class="ic"><use href="#i-clock"/></svg>بالساعة</button></div>
         <div class="bk-b">
           <div class="mode" data-for="airport">
             <div class="dir"><label><input type="radio" name="dir" value="from" checked><span>استقبال من المطار</span></label><label><input type="radio" name="dir" value="to"><span>توصيل للمطار</span></label></div>
@@ -114,7 +114,7 @@
 
   <section class="sec soft" id="prices">
     <div class="wrap"><div class="head c"><span class="eb">أسعار واضحة</span><h2>أسعار تحويلات مطار القاهرة</h2><p class="dim">السعر شامل البنزين والكارتة والانتظار لحد ساعة. للمشوار الواحد داخل القاهرة الكبرى.</p></div>
-      <div class="ptable-w"><table class="ptable" id="ptable"></table></div></div>
+      <div class="ptable-w" tabindex="0" role="group" aria-label="جدول الأسعار"><table class="ptable" id="ptable"></table></div></div>
   </section>
 
   <section class="cta" data-bg="1503177119275-0aa32b3a9368">
@@ -126,9 +126,9 @@
   <div class="wrap ft-in">
     <div><a href="#top" class="logo"><svg viewBox="0 0 64 22" class="lg-car"><path d="M4 16c0-3 2-4 6-5l8-5c3-2 7-2 12-2 6 0 10 2 14 6l10 1c4 .5 6 2 6 5"/></svg><b>MASTER</b><small>LIMOUSINE</small></a>
       <div class="soc"><a href="#" aria-label="فيسبوك"><svg class="ic"><use href="#i-fb"/></svg></a><a href="#" aria-label="إنستجرام"><svg class="ic"><use href="#i-ig"/></svg></a><a href="#" class="waL" aria-label="واتساب"><svg class="ic"><use href="#i-wa"/></svg></a></div></div>
-    <div><h4>روابط سريعة</h4><a href="#top">الرئيسية</a><a href="#about">من إحنا</a><a href="#services">خدماتنا</a><a href="#fleet">أسطولنا</a><button data-mine>حجوزاتي</button></div>
-    <div><h4>خدماتنا</h4><a href="#services">تحويلات المطار</a><a href="#services">السفر للمحافظات</a><a href="#services">خدمات الشركات</a><a href="#services">عربيات الأفراح</a></div>
-    <div class="ft-c"><h4>تواصل معانا</h4><p><svg class="ic"><use href="#i-phone"/></svg><span dir="ltr">010 6985 1000</span></p><p><svg class="ic"><use href="#i-wa"/></svg><span dir="ltr">012 8294 2807</span></p><p><svg class="ic"><use href="#i-mail"/></svg>info@masterlimousine.com</p><p><svg class="ic"><use href="#i-pin"/></svg>القاهرة، مصر الجديدة</p><p><svg class="ic"><use href="#i-clock"/></svg>متاحين 24 ساعة</p></div>
+    <div><h4 role="heading" aria-level="2">روابط سريعة</h4><a href="#top">الرئيسية</a><a href="#about">من إحنا</a><a href="#services">خدماتنا</a><a href="#fleet">أسطولنا</a><button data-mine>حجوزاتي</button></div>
+    <div><h4 role="heading" aria-level="2">خدماتنا</h4><a href="#services">تحويلات المطار</a><a href="#services">السفر للمحافظات</a><a href="#services">خدمات الشركات</a><a href="#services">عربيات الأفراح</a></div>
+    <div class="ft-c"><h4 role="heading" aria-level="2">تواصل معانا</h4><p><svg class="ic"><use href="#i-phone"/></svg><span dir="ltr">010 6985 1000</span></p><p><svg class="ic"><use href="#i-wa"/></svg><span dir="ltr">012 8294 2807</span></p><p><svg class="ic"><use href="#i-mail"/></svg>info@masterlimousine.com</p><p><svg class="ic"><use href="#i-pin"/></svg>القاهرة، مصر الجديدة</p><p><svg class="ic"><use href="#i-clock"/></svg>متاحين 24 ساعة</p></div>
   </div>
   <div class="wrap ft-bot"><span>© <span id="yr"></span> ماستر ليموزين. كل الحقوق محفوظة. نسخة تجريبية.</span><span>رحلتك.. مسؤوليتنا</span></div>
 </footer>
@@ -140,6 +140,7 @@
 <aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="الحجز"></aside>
 <div class="toast" id="toast" role="status"></div>
 <script src="assets/js/data.js"></script>
-<script src="assets/js/app.js"></script>
+<script src="assets/js/app.js?v=20261223"></script>
+<script>document.querySelectorAll('#drawer,#kzCart,#kzMenu').forEach(d=>{const f=()=>{d.inert=d.getAttribute('aria-hidden')==='true'};f();new MutationObserver(f).observe(d,{attributes:true,attributeFilter:['aria-hidden']})});</script>
 </body>
 </html>
