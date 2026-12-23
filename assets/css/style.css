@@ -154,7 +154,8 @@ h1,h2,h3,h4{margin:0;line-height:1.3}
 }
 
 /* readable text contrast */
-.head.c>.eb{color:#8a6100}
+.head.c>.eb{color:#1c57c9}
 
 /* blue text on black needs the lighter tone */
 .logo small,.nav a:hover,.nav a.is-on,.hero h1 em,.hero .eb,.trust .ic,.stats b,.about .eb,.cta .big,.ft-c .ic,.ft a:hover,.ft button:hover,.tot b{color:var(--y-l)}
+.hero{background-blend-mode:normal,luminosity}
